@@ -11,3 +11,9 @@
 *.dll
 *.pdb
 *.ilk
+
+# local-only parts of the guide
+guide/guide-local.html
+guide/local-books.txt
+guide/mockups.html
+__pycache__/

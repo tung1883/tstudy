@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Problem patterns: field guide</title>
+<style>
+@font-face{font-family:Nunito;src:url(data:font/woff2;base64,/*FONT*/) format('woff2');font-weight:500 900}
+/*CSS*/
+</style>
+</head>
+<body>
+<nav id="side" aria-label="Sections">
+  <div class="logo">patterns</div>
+  <button class="btn" id="findbtn">Search <kbd>/</kbd></button>
+  <div id="tracks" aria-label="Tracks"></div>
+  <div id="navlist" style="display:contents"></div>
+  <div class="grow"></div>
+  <button class="btn" id="theme">Light / dark</button>
+</nav>
+<main>
+  <div class="wrap">
+    <section id="top">
+      <h1 id="title"></h1>
+      <p class="muted" id="sub"></p>
+      <div class="stats" id="stats"></div>
+      <p style="margin-top:20px"><button class="btn primary" data-go="map">Start with the map</button> <button class="btn" data-go="all">Browse cards</button></p>
+    </section>
+    <section id="path"><h2>Build a bank service</h2><div id="bankbody"></div></section>
+    <section id="map"><h2 id="ask"></h2><div id="mapbody"></div></section>
+    <section id="size" class="panelbox">
+      <h2>How big can n be?</h2>
+      <p class="muted">Drag n. A bar is green if that complexity fits in about 10^8 simple operations.</p>
+      <input id="n" type="range" min="1" max="9" step=".05" value="5" aria-label="Input size, power of ten">
+      <div id="cx"></div>
+    </section>
+    <section id="land">
+      <h2>The territory</h2>
+      <div class="filters" style="justify-content:space-between;align-items:center"><span class="muted">The 24 largest patterns. Area and shade both show the number of problems.</span><div id="sitepick"></div></div>
+      <div class="tree" id="treemap"></div>
+    </section>
+    <section id="all">
+      <h2>All cards</h2>
+      <div class="filters"><input type="search" id="find" placeholder="Search cards by name or symptom" aria-label="Search cards"></div>
+      <div id="units"></div>
+    </section>
+    <section id="books"><h2>Reading list</h2><div id="booklist"></div></section>
+    <p class="muted">Algorithm problems were assigned to patterns by script from site tags and titles, so some are wrong. AtCoder publishes no tags, so most of its problems are uncategorized.</p>
+  </div>
+</main>
+<dialog id="drawer" aria-label="Pattern detail"><div id="panel"></div></dialog>
+<dialog id="finder" aria-label="Search"><div class="box"><input type="search" id="fq" role="combobox" aria-expanded="true" aria-controls="fr" placeholder="Search anything: 84, cf 4A, deadlock, TCP" autocomplete="off"><p class="muted" id="fnote"></p><div class="frbox"><ul id="fr" role="listbox"></ul></div></div></dialog>
+<div id="tip"></div>
+<script>
+const D = /*DATA*/null;
+const esc = s => String(s).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+/*JS*/
+</script>
+</body>
+</html>
