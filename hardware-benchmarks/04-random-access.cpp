@@ -3,7 +3,7 @@
 #include <numeric>
 #include <random>
 #include <vector>
-#include "bench_common.hpp"
+#include "bench-common.hpp"
 
 /*
  * From the talk: sequential access, fixed-stride ("wrong order") access,

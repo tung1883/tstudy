@@ -1,7 +1,7 @@
 #include <cstdint>
 #include <cstdio>
 #include <cstring>
-#include "bench_common.hpp"
+#include "bench-common.hpp"
 
 /*
  * From the talk: repeatedly multiplying a float by a number close to (but

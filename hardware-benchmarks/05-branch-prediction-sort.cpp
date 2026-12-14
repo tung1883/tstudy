@@ -2,7 +2,7 @@
 #include <cstdio>
 #include <random>
 #include <vector>
-#include "bench_common.hpp"
+#include "bench-common.hpp"
 
 /*
  * From the talk: counting how many elements of a vector<float> are > 0

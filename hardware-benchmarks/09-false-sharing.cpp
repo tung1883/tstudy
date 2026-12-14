@@ -1,7 +1,7 @@
 #include <cstdio>
 #include <thread>
 #include <vector>
-#include "bench_common.hpp"
+#include "bench-common.hpp"
 
 /*
  * From the talk: cache lines, not individual variables, are the unit of

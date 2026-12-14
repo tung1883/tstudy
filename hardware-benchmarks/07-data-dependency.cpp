@@ -1,6 +1,6 @@
 #include <cstdio>
 #include <vector>
-#include "bench_common.hpp"
+#include "bench-common.hpp"
 
 /*
  * From the talk: a serial dependency chain -- each result depending on

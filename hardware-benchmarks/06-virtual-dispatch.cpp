@@ -3,7 +3,7 @@
 #include <memory>
 #include <random>
 #include <vector>
-#include "bench_common.hpp"
+#include "bench-common.hpp"
 
 /*
  * From the talk: the "cost of virtual functions" people worry about is

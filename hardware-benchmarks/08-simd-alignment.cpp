@@ -1,6 +1,6 @@
 #include <cstdio>
 #include <vector>
-#include "bench_common.hpp"
+#include "bench-common.hpp"
 
 /*
  * From the talk: a classic multiply-add mixing loop (dst[i] += src[i] * gain)

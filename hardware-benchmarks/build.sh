@@ -11,11 +11,11 @@ FLAGS="-O3 -std=c++17 -march=native"
 for src in *.cpp; do
     name="${src%.cpp}"
     extra_libs=""
-    if [[ "$src" == *false_sharing* ]]; then
+    if [[ "$src" == *false-sharing* ]]; then
         extra_libs="-lpthread"
     fi
     echo "Building $src -> $name.exe"
     "$CXX" $FLAGS "$src" -o "$name.exe" $extra_libs
 done
 
-echo "Done. Run any ./NN_name.exe to see its results."
+echo "Done. Run any ./NN-name.exe to see its results."

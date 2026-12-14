@@ -1,6 +1,6 @@
 #include <cstdio>
 #include <vector>
-#include "bench_common.hpp"
+#include "bench-common.hpp"
 
 /*
  * From the talk: memory is fetched in whole cache lines (64 bytes = 16

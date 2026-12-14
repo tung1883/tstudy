@@ -5,10 +5,10 @@ Reproductions of the hardware-effects benchmarks from Timur Doumler's talk
 `main()`. Build all with `./build.sh`, or one at a time:
 
 ```
-g++ -O3 -std=c++17 -march=native 01_row_vs_column_major.cpp -o 01.exe
+g++ -O3 -std=c++17 -march=native 01-row-vs-column-major.cpp -o 01.exe
 ```
 
-`09_false_sharing.cpp` also needs `-lpthread`.
+`09-false-sharing.cpp` also needs `-lpthread`.
 
 Micro-benchmarks: numbers are illustrations, not guarantees. They depend on CPU,
 compiler, and flags. Built and verified on an AMD Ryzen 5 5600H, g++ (MinGW)

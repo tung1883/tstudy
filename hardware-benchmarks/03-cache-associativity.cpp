@@ -1,6 +1,6 @@
 #include <cstdio>
 #include <vector>
-#include "bench_common.hpp"
+#include "bench-common.hpp"
 
 /*
  * From the talk: caches are N-way set-associative, not fully associative.

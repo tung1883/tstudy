@@ -1,7 +1,7 @@
 #include <cstdio>
 #include <cstring>
 #include <vector>
-#include "bench_common.hpp"
+#include "bench-common.hpp"
 
 /*
  * Scalar (non-SIMD) unaligned access, distinct from 08 which is about
